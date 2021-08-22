@@ -7,9 +7,6 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 
 ### In Progress 1.5.0 Work
 
-Finish Aspect
-- Test on Linux
-
 Fix Project Structure
 - better error handling for case where test class has no java_test defined
 - test multiple test source dirs, check if launcher works
@@ -20,8 +17,8 @@ Fix Project Structure
 - flush all caches when a build file changes
 
 Fix 1:1:1
-  - reduce import offers in tree control if children are detected to be 1:1:1
-  - if tests are in subBuild, need to include as a project, fix the name, remove test source folder from parent
+- reduce import offers in tree control if children are detected to be 1:1:1
+- if tests are in subBuild, need to include as a project, fix the name, remove test source folder from parent
 
 Finish Project Structure
 - test with Bazel 4.x
@@ -35,15 +32,18 @@ Finish Project Structure
 - basicrestservice/SimpleFuncTest cannot be run by itself
 
 
-### Tech Debt
+### Small Tech Debt
 
+- remove json-simple.jar dep in build
 - link to CI job from Windows.md
 - InputStreams -> Readers
 - review all log error messages, which ones should be presented to user?
 - rework Structure to not use raw strings for path, need a FSPath class
-- remove Targets from ProjectStructure
+- remove Targets member from ProjectStructure
 - regenerate screen shots with proper icon, dark mode
 - do another sweep of code that can be composted to SDK
+
+### Bigger Tech Debt 
 - Move more comprehensive functional tests from Core -> SDK
 - Headless Eclipse for running integration tests
 - Add matrix CI for bazel versions
