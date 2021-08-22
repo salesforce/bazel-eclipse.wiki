@@ -1,7 +1,5 @@
-# Opinionated Java Classpath Container
-
 This document describes a proposal for a new way of calculating the Java classpath in Eclipse for Bazel projects.
-This was proposed by Gunnar Wagenknecht in [PR #268](https://github.com/salesforce/bazel-eclipse/pull/268)
+This was proposed by [Gunnar Wagenknecht](https://github.com/guw) in [PR #268](https://github.com/salesforce/bazel-eclipse/pull/268)
 Comments can be found there.
 
 Overall, I (plaird) feel this is a good concept.
