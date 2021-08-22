@@ -26,6 +26,11 @@ Finish Project Structure
 - test on Windows
 - test on Linux
 
+Language Server move-in
+- identify overlapping Eclipse aware classes
+- create a shared bazel-eclipse-common plugin for those classes
+- rename repo to _bazel-ide_?
+
 ### Bugs to File
 - Run Configurations; Junit; class search is broken
 - if build fails during import, e.g. BUILD syntax error, we should throw up an error dialog
