@@ -47,6 +47,9 @@ Language Server move-in
 - remove Targets member from ProjectStructure
 - regenerate screen shots with proper icon, dark mode
 - do another sweep of code that can be composted to SDK
+- major code coverage outages (wiki page explains how to see it)
+  - Global Search Index feature
+  - BEP
 
 ### Bigger Tech Debt 
 - Move more comprehensive functional tests from Core -> SDK
@@ -81,7 +84,6 @@ Language Server move-in
   - More fine grained status messages during import
 - Large workspace support
   - better incremental logging
-- implement code coverage and fix outages
 - Run -> External tools - we should populate it with Bazel commands
 
 ### Bigger/Long Term Ideas
