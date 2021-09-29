@@ -50,6 +50,7 @@ Language Server move-in
 - major code coverage outages (wiki page explains how to see it)
   - Global Search Index feature
   - BEP
+- create GitHub Issue templates for bugs/enhancements/questions/BEF vs BJLS
 
 ### Bigger Tech Debt 
 - Move more comprehensive functional tests from Core -> SDK
