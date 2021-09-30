@@ -8,19 +8,18 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 ### In Progress 1.5.0 Work
 
 Fix Project Structure
-- better error handling for case where test class has no java_test defined
+- second test folder needs to have testbin2 as output, and Contains Test Classes as true
 - test multiple test source dirs, check if launcher works
 - Scone abstractions SingleClasspathResourceTest.loadSingleResource fails from Eclipse
   java.lang.IllegalStateException: The classpath has more than one resource at path [settings-path.properties]
      at com.salesforce.sconems.abstractions.io.SingleClasspathResource.failIfMultipleMatchingResources(SingleClasspathResource.java:49)
-- troubleshoot against large ls workspace
-- flush all caches when a build file changes
 
 Fix 1:1:1
 - reduce import offers in tree control if children are detected to be 1:1:1
 - if tests are in subBuild, need to include as a project, fix the name, remove test source folder from parent
 
 Finish Project Structure
+- troubleshoot against large ls workspace
 - test with Bazel 4.x
 - update conforming doc
 - test on Windows
@@ -35,6 +34,8 @@ Language Server move-in
 - Run Configurations; Junit; class search is broken
 - if build fails during import, e.g. BUILD syntax error, we should throw up an error dialog
 - basicrestservice/SimpleFuncTest cannot be run by itself
+- better error handling for case where test class has no java_test defined
+- flush all caches when a build file changes
 
 
 ### Small Tech Debt
@@ -51,6 +52,7 @@ Language Server move-in
   - Global Search Index feature
   - BEP
 - create GitHub Issue templates for bugs/enhancements/questions/BEF vs BJLS
+- see multiple "Build file cache miss" messages for same package during import, small perf hit for that
 
 ### Bigger Tech Debt 
 - Move more comprehensive functional tests from Core -> SDK
