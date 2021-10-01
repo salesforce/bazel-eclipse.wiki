@@ -5,48 +5,53 @@ End users will find it difficult to parse the list of Issues if we put them all 
 Instead, I prefer to keep an informal list and promote items to Issues when it is time to implement them.
 For tech debt items that take less than a couple of hours, I don't even promote them to Issues I just work them.
 
-### In Progress 1.5.0 Work
+## In Progress 1.5.0 Work
 
-Fix Project Structure
-- second test folder needs to have testbin2 as output, and Contains Test Classes as true
-- test multiple test source dirs, check if launcher works
+### Finish Project Structure Feature (1.5)
 - Scone abstractions SingleClasspathResourceTest.loadSingleResource fails from Eclipse
   java.lang.IllegalStateException: The classpath has more than one resource at path [settings-path.properties]
      at com.salesforce.sconems.abstractions.io.SingleClasspathResource.failIfMultipleMatchingResources(SingleClasspathResource.java:49)
-
-Fix 1:1:1
-- reduce import offers in tree control if children are detected to be 1:1:1
-- if tests are in subBuild, need to include as a project, fix the name, remove test source folder from parent
-
-Finish Project Structure
 - troubleshoot against large ls workspace
-- test with Bazel 4.x
-- update conforming doc
-- test on Windows
-- test on Linux
 
-Language Server move-in
-- identify overlapping Eclipse aware classes
-- create a shared bazel-eclipse-common plugin for those classes
-- rename repo to _bazel-ide_?
-
-### Bugs to File
+### Bugs to File (maybe some for 1.5)
 - Run Configurations; Junit; class search is broken
 - if build fails during import, e.g. BUILD syntax error, we should throw up an error dialog
 - basicrestservice/SimpleFuncTest cannot be run by itself
 - better error handling for case where test class has no java_test defined
 - flush all caches when a build file changes
+- multivariate workspace import error
+
+### Small Tech Debt (1.5)
+
+- remove json-simple.jar dep in build
+- link to CI job from Windows.md
+- regenerate screen shots with proper icon, dark mode
+
+### Final Release Testing and Rollout
+- test with Bazel 4.x
+- test on Windows
+- test on Linux
+- update conforming doc just before release
+
+
+## Post 1.5 
+
+Improve 1:1:1 (not for 1.5)
+- reduce import offers in tree control if children are detected to be 1:1:1
+- if tests are in subBuild, need to include as a project, fix the name, remove test source folder from parent
+
+Language Server move-in (not for 1.5)
+- identify overlapping Eclipse aware classes
+- create a shared bazel-eclipse-common plugin for those classes
+- rename repo to _bazel-ide_?
 
 
 ### Small Tech Debt
 
-- remove json-simple.jar dep in build
-- link to CI job from Windows.md
 - InputStreams -> Readers
 - review all log error messages, which ones should be presented to user?
 - rework Structure to not use raw strings for path, need a FSPath class
 - remove Targets member from ProjectStructure
-- regenerate screen shots with proper icon, dark mode
 - do another sweep of code that can be composted to SDK
 - major code coverage outages (wiki page explains how to see it)
   - Global Search Index feature
@@ -70,14 +75,14 @@ Language Server move-in
   - Global Classpath on a background thread?
   - Parallel streaming scan for glbal classpath search and gather
   - Trigger indexing of Command-T after global classpath is bound
-- create workspace level prefs file .bazeleclipse as an alternative to the annotation approach
+- Create workspace level prefs file .bazeleclipse as an alternative to the annotation approach
   - source folder relative names to avoid queries
   - global search settings
-- emit a Build warning if implicit deps are being used
+- Emit a Build warning if implicit deps are being used
 - Reorg Bazel prefs
   - create subcategories
   - checkboxes to disable particular hygiene warnings
-- re-implement Import wizard
+- Re-implement Import wizard
   - replace Aspect with Bazel Query for dep analysis during import
   - First screen: ask for WORKSPACE
   - Second screen: three workflows 1) existing tree picker 2) File chooser to pick subtree, then #1 tree picker 3) projectview
@@ -91,7 +96,9 @@ Language Server move-in
 
 ### Bigger/Long Term Ideas
 
-- implement extension mechanism in SDK
+- Implement a classpath container that is centered on java_library
+  - would allow us to create a one Eclipse project for each java_library in a package
+- Implement extension mechanism in SDK
 - remote cache for Aspects
 - BSP server on top of SDK
   - contribute to BSP directly (would need Scala, Kotlin support in SDK)
