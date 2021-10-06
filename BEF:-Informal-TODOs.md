@@ -8,17 +8,12 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 ## In Progress 1.5.0 Work
 
 ### Finish Project Structure Feature (1.5)
-- Scone abstractions SingleClasspathResourceTest.loadSingleResource fails from Eclipse
-  java.lang.IllegalStateException: The classpath has more than one resource at path [settings-path.properties]
-     at com.salesforce.sconems.abstractions.io.SingleClasspathResource.failIfMultipleMatchingResources(SingleClasspathResource.java:49)
 - troubleshoot against large ls workspace
 
 ### Bugs to File (maybe some for 1.5)
 - Run Configurations; Junit; class search is broken
 - if build fails during import, e.g. BUILD syntax error, we should throw up an error dialog
 - basicrestservice/SimpleFuncTest cannot be run by itself
-- better error handling for case where test class has no java_test defined
-- flush all caches when a build file changes
 - multivariate workspace import error
 
 ### Small Tech Debt (1.5)
@@ -106,3 +101,9 @@ Language Server move-in (not for 1.5)
 - Bazel IDE preflight
   - build rule that is a bit like an aspect but is a rule in a BUILD file
   - outputs an enhanced projectivew that has all the dep/source structure/test classpath info
+
+### Low Priority
+
+- Scone abstractions SingleClasspathResourceTest.loadSingleResource fails from Eclipse
+  java.lang.IllegalStateException: The classpath has more than one resource at path [settings-path.properties]
+     at com.salesforce.sconems.abstractions.io.SingleClasspathResource.failIfMultipleMatchingResources(SingleClasspathResource.java:49)
