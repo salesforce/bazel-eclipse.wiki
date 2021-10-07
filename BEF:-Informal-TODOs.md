@@ -24,12 +24,13 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 
 ### Final Release Testing and Rollout
 - test with Bazel 4.x
-- test on Windows
-- test on Linux
 - update conforming doc just before release
 
 
 ## Post 1.5 
+
+Improve Project Structure
+- hint file for structure
 
 Improve 1:1:1 (not for 1.5)
 - reduce import offers in tree control if children are detected to be 1:1:1
