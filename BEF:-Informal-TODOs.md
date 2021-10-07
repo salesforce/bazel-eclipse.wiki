@@ -7,26 +7,28 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 
 ## In Progress 1.5.0 Work
 
+### Final Release Testing and Rollout
+- test with Bazel 4.x
+- update conforming doc just before release
+
 ### Bugs to File (maybe some for 1.5)
 - Run Configurations; Junit; class search is broken
 - if build fails during import, e.g. BUILD syntax error, we should throw up an error dialog
 - basicrestservice/SimpleFuncTest cannot be run by itself
-- multivariate workspace import error
 
 ### Small Tech Debt (1.5)
 
 - remove json-simple.jar dep in build
 - link to CI job from Windows.md
 - regenerate screen shots with proper icon, dark mode
-
-### Final Release Testing and Rollout
-- test with Bazel 4.x
-- update conforming doc just before release
+- figure out why DanglingTest runs when you run all junit tests in the project
+- figure out the resource file issue in the multivariate project (not BEF specific)
+- pref for disabling the checkstyle error dialog
 
 
 ## Post 1.5 
 
-Improve Project Structure
+Improve Project Structure (not for 1.5)
 - hint file for structure
 - stop using the 'test' dirname hack
 
