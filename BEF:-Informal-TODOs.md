@@ -7,9 +7,6 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 
 ## In Progress 1.5.0 Work
 
-### Finish Project Structure Feature (1.5)
-- troubleshoot against large ls workspace
-
 ### Bugs to File (maybe some for 1.5)
 - Run Configurations; Junit; class search is broken
 - if build fails during import, e.g. BUILD syntax error, we should throw up an error dialog
@@ -31,6 +28,7 @@ For tech debt items that take less than a couple of hours, I don't even promote 
 
 Improve Project Structure
 - hint file for structure
+- stop using the 'test' dirname hack
 
 Improve 1:1:1 (not for 1.5)
 - reduce import offers in tree control if children are detected to be 1:1:1
